@@ -25,7 +25,7 @@ curl -fsSL https://get.docker.com | sh
 ### 2. Projekt holen und starten
 
 ```bash
-git clone https://github.com/DEIN-NAME/kinofield.git
+git clone https://github.com/DanielDummheit/kinofield.git
 cd kinofield
 docker compose up -d --build
 ```
@@ -95,15 +95,39 @@ docker run --rm -v kinofield_kinofield-data:/data -v $(pwd):/backup alpine tar c
 
 ---
 
-## Weg 2: Railway, Render oder Fly.io
+## Weg 2: Render, Railway oder Fly.io
 
 Diese Plattformen bauen das `Dockerfile` automatisch.
 
-1. Auf der Plattform: **New Project → Deploy from GitHub** → Repository `kinofield` wählen.
-2. Ein **Volume** anlegen und einhängen:
-   - Mount-Pfad: `/var/lib/kinofield`
-3. Die Plattform setzt `PORT` selbst. Kinofield liest `PORT` und lauscht auf `0.0.0.0`.
-4. Domain in den Einstellungen erzeugen oder eine eigene Domain verbinden.
+### Render (Klick-Deploy)
+
+Die Datei `render.yaml` ist im Repo. Sie legt Web-Service, Volume und `DATA_DIR` an.
+
+1. https://dashboard.render.com/blueprints öffnen → **New Blueprint Instance** → Repo `DanielDummheit/kinofield` wählen.
+2. Render liest `render.yaml` und fragt nach einem Namen. Bestätigen.
+3. Nach dem ersten Deploy etwa 2 Minuten warten, bis die Beispiel-Clips erzeugt sind.
+
+Hinweis: Render braucht für ein Volume einen bezahlten Plan (Starter). Ohne Volume gehen alle Videos bei jedem Neustart verloren.
+
+### Railway
+
+1. https://railway.com/new → **Deploy from GitHub repo** → `DanielDummheit/kinofield` wählen.
+2. **+ Volume** anlegen und einhängen: Mount-Pfad `/var/lib/kinofield`.
+3. Railway setzt `PORT` selbst. Kinofield liest `PORT` und lauscht auf `0.0.0.0`.
+4. Unter Settings → Networking eine Domain erzeugen.
+
+### Fly.io
+
+Die Datei `fly.toml` ist im Repo. Auf dem eigenen Rechner:
+
+```bash
+fly auth login
+fly launch --no-deploy
+fly volumes create kinofield_data --region fra --size 5
+fly deploy
+```
+
+Danach zeigt `fly status` die URL.
 
 Nach dem ersten Deploy etwa 2 Minuten warten, bis die Beispiel-Clips erzeugt sind.
 
@@ -132,7 +156,7 @@ Hinweis: Nach dem Gratis-Kontingent kosten diese Plattformen meist mehr als ein 
 curl -fsSL https://deb.nodesource.com/setup_24.x | bash -
 apt install -y nodejs ffmpeg git
 
-git clone https://github.com/DEIN-NAME/kinofield.git
+git clone https://github.com/DanielDummheit/kinofield.git
 cd kinofield
 npm ci
 npm run fonts

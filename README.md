@@ -89,6 +89,12 @@ See [DEPLOY.md](DEPLOY.md) (German). Short version: on a VPS with Docker:
 docker compose up -d --build
 ```
 
+Or with a hosted platform (Dockerfile + persistent volume are included):
+
+- **Render:** `render.yaml` blueprint at https://dashboard.render.com/blueprints (paid plan needed for a disk)
+- **Railway:** deploy from GitHub, add a volume at `/var/lib/kinofield`
+- **Fly.io:** `fly.toml` + `fly volumes create kinofield_data --region fra --size 5`
+
 ## Notes
 
 - There is no login. All visitors share one gallery and can view and delete renders.

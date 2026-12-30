@@ -1,0 +1,17 @@
+# Render Blueprint: https://dashboard.render.com/blueprints
+# Creates the web service, a persistent disk and the data folder.
+services:
+  - type: web
+    name: kinofield
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: DATA_DIR
+        value: /var/lib/kinofield
+    disk:
+      name: kinofield-data
+      mountPath: /var/lib/kinofield
+      sizeGB: 5

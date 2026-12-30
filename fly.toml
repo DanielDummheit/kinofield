@@ -1,0 +1,21 @@
+# Fly.io config. Create the volume once before the first deploy:
+#   fly volumes create kinofield_data --region fra --size 5
+app = "kinofield"
+primary_region = "fra"
+
+[build]
+
+[env]
+  DATA_DIR = "/data"
+  PORT = "3004"
+
+[http_service]
+  internal_port = 3004
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+
+[[mounts]]
+  source = "kinofield_data"
+  destination = "/data"

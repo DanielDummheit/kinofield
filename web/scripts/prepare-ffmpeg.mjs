@@ -1,5 +1,6 @@
-// Copies the ffmpeg.wasm core + worker files into public/ffmpeg so the app
-// serves them from its own origin (works offline from any static host).
+// Copies the small ffmpeg.wasm worker files into public/ffmpeg. The 35 MB
+// core (ffmpeg-core.js + .wasm) is loaded from the jsDelivr CDN at runtime,
+// so the built site stays around 4 MB and fits any static host.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,9 +10,16 @@ const nm = path.join(root, 'node_modules');
 const out = path.join(root, 'public', 'ffmpeg');
 fs.mkdirSync(out, { recursive: true });
 
+// Drop stale core files from older builds so they are not copied into dist/.
+for (const old of ['ffmpeg-core.js', 'ffmpeg-core.wasm']) {
+  try {
+    fs.unlinkSync(path.join(out, old));
+  } catch {
+    /* not there */
+  }
+}
+
 const files = [
-  ['@ffmpeg/core/dist/esm/ffmpeg-core.js', 'ffmpeg-core.js'],
-  ['@ffmpeg/core/dist/esm/ffmpeg-core.wasm', 'ffmpeg-core.wasm'],
   ['@ffmpeg/ffmpeg/dist/esm/worker.js', 'worker.js'],
   ['@ffmpeg/ffmpeg/dist/esm/const.js', 'const.js'],
   ['@ffmpeg/ffmpeg/dist/esm/utils.js', 'utils.js'],

@@ -25,7 +25,8 @@ Things that are different:
 
 - **Speed:** ffmpeg runs in a single WebAssembly thread, so a 1080p clip takes tens of seconds
   instead of a few seconds (phones are slower than a PC).
-- **First start:** the browser downloads the 35 MB ffmpeg core once, then caches it.
+- **First start:** the browser downloads the 35 MB ffmpeg core from the jsDelivr CDN once, then
+  keeps it in the browser cache. The built site itself is only about 4 MB.
 - **AI first frames are still images with camera motion.** Free keyless AI image services have
   limits (about one image per 45 seconds per network on Pollinations). When the free slot is
   busy, the app uses a0.dev or the local painter. Real free AI *video* models are not available
@@ -37,7 +38,7 @@ Things that are different:
 
 ```bash
 npm install
-npm run build      # copies ffmpeg.wasm core to public/ffmpeg, typechecks, builds dist/
+npm run build      # copies the ffmpeg worker files, typechecks, builds dist/
 npm run preview    # http://localhost:3004
 ```
 
@@ -52,5 +53,7 @@ KF_BASE=./ npm run build
 Upload the contents of `dist/` to the `gh-pages` branch (or any static host). The build with
 `KF_BASE=./` uses relative paths, so it works under `https://<user>.github.io/<repo>/`.
 
-The ffmpeg core files (`public/ffmpeg`) are copied from the npm packages `@ffmpeg/core` and
-`@ffmpeg/ffmpeg` by `scripts/prepare-ffmpeg.mjs`; they are not stored in git.
+The ffmpeg worker files (`public/ffmpeg`) are copied from `@ffmpeg/ffmpeg` by
+`scripts/prepare-ffmpeg.mjs`; they are not stored in git. To self-host the 35 MB core instead of
+using the CDN, build with `VITE_FFMPEG_CORE_BASE=./ffmpeg` and place `ffmpeg-core.js` and
+`ffmpeg-core.wasm` from `@ffmpeg/core` in `public/ffmpeg/`.

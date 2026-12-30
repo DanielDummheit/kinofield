@@ -151,9 +151,14 @@ async function loadFFmpeg(): Promise<FFmpeg> {
     ff.on('progress', ({ progress }) => {
       if (progressCb && Number.isFinite(progress)) progressCb(Math.max(0, Math.min(1, progress)));
     });
+    // The core is ~35 MB: load it from the CDN (immutable cache) so the static
+    // site stays small. Set VITE_FFMPEG_CORE_BASE to self-host the core instead.
+    const coreBase = (
+      import.meta.env.VITE_FFMPEG_CORE_BASE || 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.13.0/dist/esm'
+    ).replace(/\/$/, '');
     await ff.load({
-      coreURL: asset('ffmpeg/ffmpeg-core.js'),
-      wasmURL: asset('ffmpeg/ffmpeg-core.wasm'),
+      coreURL: `${coreBase}/ffmpeg-core.js`,
+      wasmURL: `${coreBase}/ffmpeg-core.wasm`,
       classWorkerURL: asset('ffmpeg/worker.js'),
     });
     ffmpeg = ff;

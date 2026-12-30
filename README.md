@@ -6,6 +6,14 @@ no watermark.
 
 > Clean-room rebuild: own brand, own copy, own generated assets. Not affiliated with any other AI video service.
 
+## Browser edition (no server)
+
+The [`web/`](web/README.md) folder holds **Kinofield Web**: the same studio as a static site. First
+frames, camera moves, grading and MP4 encoding run in the browser (ffmpeg.wasm + canvas), and the
+gallery is stored in the browser (IndexedDB). It keeps Full HD 30 fps H.264/AAC and encodes at
+CRF 19 for better quality than the server build. Deployed on GitHub Pages from the `gh-pages`
+branch and on Freebuff Sites: https://kinofield-75zs2k-preview.freebuff.site
+
 ## Features
 
 - **Text to video** and **image to video** (uploaded photo becomes the animated first frame)

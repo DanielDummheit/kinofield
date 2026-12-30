@@ -1,0 +1,13 @@
+services:
+  kinovoice:
+    build: .
+    ports:
+      - "3004:3004"
+    environment:
+      - DATA_DIR=/var/lib/kinovoice
+    volumes:
+      - kinovoice-data:/var/lib/kinovoice
+    restart: unless-stopped
+
+volumes:
+  kinovoice-data:

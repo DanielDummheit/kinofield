@@ -1,0 +1,2546 @@
+[
+  {
+    "id": "young-natural-male",
+    "name": "Young Natural Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "18–25",
+    "ageGroup": "young",
+    "description": "A twenty-something man with a light, slightly textured voice. He talks like a friend across a table: relaxed rhythm, small pitch moves and no showmanship.",
+    "tags": [
+      "Natural",
+      "Relaxed",
+      "Conversational"
+    ],
+    "engineVoice": "en-US-AndrewNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Andrew",
+    "prosody": {
+      "rate": 4,
+      "pitch": 0,
+      "volume": 0
+    },
+    "order": 1
+  },
+  {
+    "id": "deep-male",
+    "name": "Deep Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "30–45",
+    "ageGroup": "adult",
+    "description": "A full chest voice with a rich bass core. Calm, warm and strong, with slow starts and clear, grounded endings.",
+    "tags": [
+      "Deep",
+      "Warm",
+      "Powerful"
+    ],
+    "engineVoice": "en-US-ChristopherNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Christopher",
+    "prosody": {
+      "rate": -4,
+      "pitch": -14,
+      "volume": 0
+    },
+    "order": 2
+  },
+  {
+    "id": "young-deep-male",
+    "name": "Young Deep Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "18–25",
+    "ageGroup": "young",
+    "description": "Young energy riding on an unusually low voice. Smooth, a little husky, with a cool and easy delivery.",
+    "tags": [
+      "Low",
+      "Smooth",
+      "Husky"
+    ],
+    "engineVoice": "en-US-BrianNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Brian",
+    "prosody": {
+      "rate": -2,
+      "pitch": -10,
+      "volume": 0
+    },
+    "order": 3
+  },
+  {
+    "id": "mature-male",
+    "name": "Mature Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "40–55",
+    "ageGroup": "mature",
+    "description": "A settled, mature British voice. Measured pacing, warm authority and the confidence of someone who has told this story before.",
+    "tags": [
+      "Mature",
+      "Controlled",
+      "Confident"
+    ],
+    "engineVoice": "en-GB-OliverNeural",
+    "locale": "en-GB",
+    "accent": "British English",
+    "speaker": "Oliver",
+    "prosody": {
+      "rate": -2,
+      "pitch": -6,
+      "volume": 0
+    },
+    "order": 4
+  },
+  {
+    "id": "elderly-male",
+    "name": "Elderly Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "65–85",
+    "ageGroup": "senior",
+    "description": "An old, dry voice with a soft fragility. The pace is slow, the tone is thin and every sentence feels lived in.",
+    "tags": [
+      "Aged",
+      "Dry",
+      "Raspy"
+    ],
+    "engineVoice": "en-US-RogerNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Roger",
+    "prosody": {
+      "rate": -12,
+      "pitch": -4,
+      "volume": -4
+    },
+    "order": 5
+  },
+  {
+    "id": "friendly-male",
+    "name": "Friendly Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "25–40",
+    "ageGroup": "adult",
+    "description": "An Irish lilt with a smile behind it. Open, easy and welcoming, like a neighbour who is glad to see you.",
+    "tags": [
+      "Warm",
+      "Approachable",
+      "Smiling"
+    ],
+    "engineVoice": "en-IE-ConnorNeural",
+    "locale": "en-IE",
+    "accent": "Irish English",
+    "speaker": "Connor",
+    "prosody": {
+      "rate": 2,
+      "pitch": 2,
+      "volume": 2
+    },
+    "order": 6
+  },
+  {
+    "id": "professional-male",
+    "name": "Professional Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "30–45",
+    "ageGroup": "adult",
+    "description": "Clean Canadian articulation and a tidy, even pace. Neutral, competent and pleasant, made for presentations and support calls.",
+    "tags": [
+      "Clear",
+      "Polished",
+      "Neutral"
+    ],
+    "engineVoice": "en-CA-LiamNeural",
+    "locale": "en-CA",
+    "accent": "Canadian English",
+    "speaker": "Liam",
+    "prosody": {
+      "rate": 0,
+      "pitch": -2,
+      "volume": 4
+    },
+    "order": 7
+  },
+  {
+    "id": "cinematic-narrator",
+    "name": "Cinematic Narrator",
+    "category": "male",
+    "gender": "Male",
+    "age": "35–55",
+    "ageGroup": "mature",
+    "description": "A big-screen storyteller. Low, deliberate and dramatic, with weight on key words and space before the reveal.",
+    "tags": [
+      "Dramatic",
+      "Deep",
+      "Epic"
+    ],
+    "engineVoice": "en-US-AndrewMultilingualNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "AndrewMultilingual",
+    "prosody": {
+      "rate": -8,
+      "pitch": -8,
+      "volume": 8
+    },
+    "order": 8
+  },
+  {
+    "id": "dark-narrator",
+    "name": "Dark Narrator",
+    "category": "male",
+    "gender": "Male",
+    "age": "30–50",
+    "ageGroup": "mature",
+    "description": "A dark, unhurried South African voice that seems to come from the shadows. Long pauses, low tone, quiet menace.",
+    "tags": [
+      "Dark",
+      "Slow",
+      "Mysterious"
+    ],
+    "engineVoice": "en-ZA-LukeNeural",
+    "locale": "en-ZA",
+    "accent": "South African English",
+    "speaker": "Luke",
+    "prosody": {
+      "rate": -12,
+      "pitch": -9,
+      "volume": -6
+    },
+    "order": 9
+  },
+  {
+    "id": "documentary-male",
+    "name": "Documentary Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "35–55",
+    "ageGroup": "mature",
+    "description": "A trusted documentary guide. Clear, grounded and balanced, with calm emphasis and a steady informative rhythm.",
+    "tags": [
+      "Authoritative",
+      "Balanced",
+      "Informative"
+    ],
+    "engineVoice": "en-US-EricNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Eric",
+    "prosody": {
+      "rate": -4,
+      "pitch": -6,
+      "volume": 2
+    },
+    "order": 10
+  },
+  {
+    "id": "podcast-male",
+    "name": "Podcast Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "25–40",
+    "ageGroup": "adult",
+    "description": "A close-mic podcast host. Casual, curious and expressive, with natural pauses and the odd thoughtful slowdown.",
+    "tags": [
+      "Conversational",
+      "Natural",
+      "Expressive"
+    ],
+    "engineVoice": "en-SG-WayneNeural",
+    "locale": "en-SG",
+    "accent": "Singapore English",
+    "speaker": "Wayne",
+    "prosody": {
+      "rate": 2,
+      "pitch": -2,
+      "volume": 0
+    },
+    "order": 11
+  },
+  {
+    "id": "radio-host-male",
+    "name": "Radio Host Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "25–45",
+    "ageGroup": "adult",
+    "description": "A bright Australian radio voice that fills the room. Fast, clear and upbeat, with punchy starts and a smile in the tone.",
+    "tags": [
+      "Energetic",
+      "Bright",
+      "Broadcast"
+    ],
+    "engineVoice": "en-AU-WilliamMultilingualNeural",
+    "locale": "en-AU",
+    "accent": "Australian English",
+    "speaker": "WilliamMultilingual",
+    "prosody": {
+      "rate": 8,
+      "pitch": 0,
+      "volume": 8
+    },
+    "order": 12
+  },
+  {
+    "id": "news-anchor-male",
+    "name": "News Anchor Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "30–50",
+    "ageGroup": "adult",
+    "description": "A studio news voice. Crisp consonants, neutral colour and a serious, even pace that makes every line sound verified.",
+    "tags": [
+      "Precise",
+      "Neutral",
+      "Serious"
+    ],
+    "engineVoice": "en-US-SteffanNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Steffan",
+    "prosody": {
+      "rate": 0,
+      "pitch": -3,
+      "volume": 4
+    },
+    "order": 13
+  },
+  {
+    "id": "commercial-male",
+    "name": "Commercial Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "25–40",
+    "ageGroup": "adult",
+    "description": "A confident ad voice with a lift on the sales line. Bright, driving and persuasive without sounding pushy.",
+    "tags": [
+      "Persuasive",
+      "Confident",
+      "Engaging"
+    ],
+    "engineVoice": "en-US-GuyNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Guy",
+    "prosody": {
+      "rate": 4,
+      "pitch": -2,
+      "volume": 8
+    },
+    "order": 14
+  },
+  {
+    "id": "luxury-advert-male",
+    "name": "Luxury Advert Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "30–50",
+    "ageGroup": "mature",
+    "description": "An elegant British baritone for premium brands. Slow, smooth and restrained, with crisp diction and quiet confidence.",
+    "tags": [
+      "Elegant",
+      "Deep",
+      "Sophisticated"
+    ],
+    "engineVoice": "en-GB-OliverNeural",
+    "locale": "en-GB",
+    "accent": "British English",
+    "speaker": "Oliver",
+    "prosody": {
+      "rate": -8,
+      "pitch": -8,
+      "volume": -2
+    },
+    "order": 15
+  },
+  {
+    "id": "casual-male",
+    "name": "Casual Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "18–30",
+    "ageGroup": "young",
+    "description": "A laid-back New Zealand voice. Friendly, unforced and casual, as if he is telling you about his day.",
+    "tags": [
+      "Relaxed",
+      "Everyday",
+      "Easygoing"
+    ],
+    "engineVoice": "en-NZ-MitchellNeural",
+    "locale": "en-NZ",
+    "accent": "New Zealand English",
+    "speaker": "Mitchell",
+    "prosody": {
+      "rate": 2,
+      "pitch": -1,
+      "volume": 0
+    },
+    "order": 16
+  },
+  {
+    "id": "street-male",
+    "name": "Street Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "18–30",
+    "ageGroup": "young",
+    "description": "A streetwise Nigerian-English voice with a rolling rhythm. Cool, quick and a little rough around the edges.",
+    "tags": [
+      "Urban",
+      "Rough",
+      "Confident"
+    ],
+    "engineVoice": "en-NG-AbeoNeural",
+    "locale": "en-NG",
+    "accent": "Nigerian English",
+    "speaker": "Abeo",
+    "prosody": {
+      "rate": 4,
+      "pitch": -2,
+      "volume": 2
+    },
+    "order": 17
+  },
+  {
+    "id": "aggressive-male",
+    "name": "Aggressive Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "25–45",
+    "ageGroup": "adult",
+    "description": "A hard, loud delivery with clipped consonants and sudden force. Every line lands like a warning.",
+    "tags": [
+      "Loud",
+      "Sharp",
+      "Forceful"
+    ],
+    "engineVoice": "en-US-GuyNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Guy",
+    "prosody": {
+      "rate": 10,
+      "pitch": -2,
+      "volume": 14
+    },
+    "order": 18
+  },
+  {
+    "id": "calm-male",
+    "name": "Calm Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "25–45",
+    "ageGroup": "adult",
+    "description": "A low, unhurried voice that slows the room down. Soft edges, steady breath and calm reassurance.",
+    "tags": [
+      "Soft",
+      "Slow",
+      "Reassuring"
+    ],
+    "engineVoice": "en-TZ-ElimuNeural",
+    "locale": "en-TZ",
+    "accent": "Tanzanian English",
+    "speaker": "Elimu",
+    "prosody": {
+      "rate": -10,
+      "pitch": -4,
+      "volume": -2
+    },
+    "order": 19
+  },
+  {
+    "id": "emotional-male",
+    "name": "Emotional Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "25–45",
+    "ageGroup": "adult",
+    "description": "A heart-on-sleeve voice. Pitch rises and falls with the story, with honest cracks and natural emotional swings.",
+    "tags": [
+      "Expressive",
+      "Dynamic",
+      "Honest"
+    ],
+    "engineVoice": "en-US-AndrewNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Andrew",
+    "prosody": {
+      "rate": -2,
+      "pitch": 2,
+      "volume": 0
+    },
+    "order": 20
+  },
+  {
+    "id": "whispering-male",
+    "name": "Whispering Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "20–45",
+    "ageGroup": "adult",
+    "description": "A quiet, close voice with air around the words. Slow, low and private, as if sharing a secret in a dark room.",
+    "tags": [
+      "Breathy",
+      "Intimate",
+      "Quiet"
+    ],
+    "engineVoice": "en-US-BrianMultilingualNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "BrianMultilingual",
+    "prosody": {
+      "rate": -12,
+      "pitch": -4,
+      "volume": -40
+    },
+    "order": 21
+  },
+  {
+    "id": "husky-male",
+    "name": "Husky Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "25–45",
+    "ageGroup": "adult",
+    "description": "A smoky, textured voice with a soft rasp. Cool and unhurried, rough in the low notes and smooth in the middle.",
+    "tags": [
+      "Husky",
+      "Smoky",
+      "Textured"
+    ],
+    "engineVoice": "en-PH-JamesNeural",
+    "locale": "en-PH",
+    "accent": "Philippine English",
+    "speaker": "James",
+    "prosody": {
+      "rate": -6,
+      "pitch": -8,
+      "volume": -2
+    },
+    "order": 22
+  },
+  {
+    "id": "smooth-male",
+    "name": "Smooth Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "25–45",
+    "ageGroup": "adult",
+    "description": "A rounded, silky voice with no hard edges. Clean tone, even breaths and an easy, flowing rhythm.",
+    "tags": [
+      "Silky",
+      "Clean",
+      "Rounded"
+    ],
+    "engineVoice": "en-US-BrianNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Brian",
+    "prosody": {
+      "rate": -2,
+      "pitch": -5,
+      "volume": 0
+    },
+    "order": 23
+  },
+  {
+    "id": "gravelly-male",
+    "name": "Gravelly Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "35–60",
+    "ageGroup": "mature",
+    "description": "A coarse, gravelly bass with a rough surface. Deep, heavy and slow, like tires on a gravel road.",
+    "tags": [
+      "Coarse",
+      "Raspy",
+      "Deep"
+    ],
+    "engineVoice": "en-US-ChristopherNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Christopher",
+    "prosody": {
+      "rate": -8,
+      "pitch": -12,
+      "volume": -2
+    },
+    "order": 24
+  },
+  {
+    "id": "energetic-male",
+    "name": "Energetic Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "20–40",
+    "ageGroup": "young",
+    "description": "A fast, bright Kenyan-English voice that runs on momentum. High energy, big smiles and quick, lively phrasing.",
+    "tags": [
+      "Fast",
+      "Bright",
+      "Expressive"
+    ],
+    "engineVoice": "en-KE-ChilembaNeural",
+    "locale": "en-KE",
+    "accent": "Kenyan English",
+    "speaker": "Chilemba",
+    "prosody": {
+      "rate": 16,
+      "pitch": 4,
+      "volume": 10
+    },
+    "order": 25
+  },
+  {
+    "id": "intelligent-male",
+    "name": "Intelligent Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "30–55",
+    "ageGroup": "mature",
+    "description": "A precise Indian-English voice with a thoughtful pace. Clear, measured and quietly clever, with weight on every idea.",
+    "tags": [
+      "Articulate",
+      "Measured",
+      "Thoughtful"
+    ],
+    "engineVoice": "en-IN-PrabhatNeural",
+    "locale": "en-IN",
+    "accent": "Indian English",
+    "speaker": "Prabhat",
+    "prosody": {
+      "rate": -4,
+      "pitch": -2,
+      "volume": 0
+    },
+    "order": 26
+  },
+  {
+    "id": "romantic-male",
+    "name": "Romantic Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "25–45",
+    "ageGroup": "adult",
+    "description": "A gentle, close-sounding voice with a warm glow. Soft pacing, tender drops and a calm, intimate tone.",
+    "tags": [
+      "Gentle",
+      "Close",
+      "Warm"
+    ],
+    "engineVoice": "en-CA-LiamNeural",
+    "locale": "en-CA",
+    "accent": "Canadian English",
+    "speaker": "Liam",
+    "prosody": {
+      "rate": -8,
+      "pitch": -3,
+      "volume": -4
+    },
+    "order": 27
+  },
+  {
+    "id": "comedic-male",
+    "name": "Comedic Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "20–40",
+    "ageGroup": "young",
+    "description": "A playful joker with bouncy timing. Quick ups and downs, exaggerated stress and a grin you can hear.",
+    "tags": [
+      "Playful",
+      "Quirky",
+      "Animated"
+    ],
+    "engineVoice": "en-US-RogerNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Roger",
+    "prosody": {
+      "rate": 8,
+      "pitch": 6,
+      "volume": 4
+    },
+    "order": 28
+  },
+  {
+    "id": "villain-male",
+    "name": "Villain Male",
+    "category": "male",
+    "gender": "Male",
+    "age": "30–55",
+    "ageGroup": "mature",
+    "description": "A cool, controlled voice with a quiet threat underneath. Low, deliberate and unnervingly calm.",
+    "tags": [
+      "Dark",
+      "Controlled",
+      "Threatening"
+    ],
+    "engineVoice": "en-HK-SamNeural",
+    "locale": "en-HK",
+    "accent": "Hong Kong English",
+    "speaker": "Sam",
+    "prosody": {
+      "rate": -10,
+      "pitch": -8,
+      "volume": -4
+    },
+    "order": 29
+  },
+  {
+    "id": "young-natural-female",
+    "name": "Young Natural Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "18–25",
+    "ageGroup": "young",
+    "description": "A fresh, clear young voice. Bright without trying, with conversational rhythm and small, real pitch changes.",
+    "tags": [
+      "Natural",
+      "Clear",
+      "Fresh"
+    ],
+    "engineVoice": "en-US-AvaNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Ava",
+    "prosody": {
+      "rate": 2,
+      "pitch": 2,
+      "volume": 0
+    },
+    "order": 30
+  },
+  {
+    "id": "soft-female",
+    "name": "Soft Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "20–40",
+    "ageGroup": "adult",
+    "description": "A gentle, airy voice with soft edges. Slow, warm and soothing, made for calming words and quiet evenings.",
+    "tags": [
+      "Gentle",
+      "Airy",
+      "Soothing"
+    ],
+    "engineVoice": "en-US-MichelleNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Michelle",
+    "prosody": {
+      "rate": -6,
+      "pitch": 2,
+      "volume": -6
+    },
+    "order": 31
+  },
+  {
+    "id": "deep-female",
+    "name": "Deep Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "30–50",
+    "ageGroup": "mature",
+    "description": "A rich, low-register female voice. Warm, rounded and mature, with a smoky depth and steady pace.",
+    "tags": [
+      "Low",
+      "Rich",
+      "Mature"
+    ],
+    "engineVoice": "en-US-AvaMultilingualNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "AvaMultilingual",
+    "prosody": {
+      "rate": -6,
+      "pitch": -10,
+      "volume": 0
+    },
+    "order": 32
+  },
+  {
+    "id": "mature-female",
+    "name": "Mature Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "40–60",
+    "ageGroup": "mature",
+    "description": "A composed British voice with grown-up warmth. Polished, steady and clear, with elegant phrasing.",
+    "tags": [
+      "Sophisticated",
+      "Warm",
+      "Controlled"
+    ],
+    "engineVoice": "en-GB-HollieNeural",
+    "locale": "en-GB",
+    "accent": "British English",
+    "speaker": "Hollie",
+    "prosody": {
+      "rate": -4,
+      "pitch": -3,
+      "volume": 0
+    },
+    "order": 33
+  },
+  {
+    "id": "elderly-female",
+    "name": "Elderly Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "65–85",
+    "ageGroup": "senior",
+    "description": "An old, gentle voice with a slight fragility. Slow, soft and warm, with the feeling of a grandmother's kitchen.",
+    "tags": [
+      "Aged",
+      "Gentle",
+      "Trembling"
+    ],
+    "engineVoice": "en-IE-EmilyNeural",
+    "locale": "en-IE",
+    "accent": "Irish English",
+    "speaker": "Emily",
+    "prosody": {
+      "rate": -14,
+      "pitch": -4,
+      "volume": -4
+    },
+    "order": 34
+  },
+  {
+    "id": "bright-female",
+    "name": "Bright Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "18–35",
+    "ageGroup": "young",
+    "description": "A high, sunny voice that smiles through every line. Quick, cheerful and full of light.",
+    "tags": [
+      "High",
+      "Cheerful",
+      "Energetic"
+    ],
+    "engineVoice": "en-US-JennyNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Jenny",
+    "prosody": {
+      "rate": 8,
+      "pitch": 6,
+      "volume": 4
+    },
+    "order": 35
+  },
+  {
+    "id": "professional-female",
+    "name": "Professional Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "25–45",
+    "ageGroup": "adult",
+    "description": "A polished, articulate voice with a confident lift. Clear consonants and a calm, capable pace.",
+    "tags": [
+      "Polished",
+      "Articulate",
+      "Confident"
+    ],
+    "engineVoice": "en-US-AriaNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Aria",
+    "prosody": {
+      "rate": -2,
+      "pitch": -1,
+      "volume": 4
+    },
+    "order": 36
+  },
+  {
+    "id": "podcast-female",
+    "name": "Podcast Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "22–40",
+    "ageGroup": "adult",
+    "description": "A natural chatty voice, close and personal. Relaxed, expressive and quick to laugh, like your favourite host.",
+    "tags": [
+      "Conversational",
+      "Natural",
+      "Expressive"
+    ],
+    "engineVoice": "en-US-EmmaNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Emma",
+    "prosody": {
+      "rate": 2,
+      "pitch": 1,
+      "volume": 0
+    },
+    "order": 37
+  },
+  {
+    "id": "radio-host-female",
+    "name": "Radio Host Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "25–45",
+    "ageGroup": "adult",
+    "description": "A lively Australian radio voice with a bright punch. Clear, quick and friendly, built to cut through the noise.",
+    "tags": [
+      "Lively",
+      "Clear",
+      "Broadcast"
+    ],
+    "engineVoice": "en-AU-NatashaNeural",
+    "locale": "en-AU",
+    "accent": "Australian English",
+    "speaker": "Natasha",
+    "prosody": {
+      "rate": 10,
+      "pitch": 4,
+      "volume": 8
+    },
+    "order": 38
+  },
+  {
+    "id": "news-anchor-female",
+    "name": "News Anchor Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "30–50",
+    "ageGroup": "adult",
+    "description": "A clear Canadian news voice. Neutral, serious and exact, with crisp starts and an even, trusted rhythm.",
+    "tags": [
+      "Precise",
+      "Neutral",
+      "Authoritative"
+    ],
+    "engineVoice": "en-CA-ClaraNeural",
+    "locale": "en-CA",
+    "accent": "Canadian English",
+    "speaker": "Clara",
+    "prosody": {
+      "rate": -2,
+      "pitch": -2,
+      "volume": 4
+    },
+    "order": 39
+  },
+  {
+    "id": "documentary-female",
+    "name": "Documentary Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "30–50",
+    "ageGroup": "adult",
+    "description": "An elegant, informative voice with a steady pulse. Clear, unhurried and quietly fascinating.",
+    "tags": [
+      "Elegant",
+      "Calm",
+      "Informative"
+    ],
+    "engineVoice": "en-IN-NeerjaNeural",
+    "locale": "en-IN",
+    "accent": "Indian English",
+    "speaker": "Neerja",
+    "prosody": {
+      "rate": -4,
+      "pitch": -2,
+      "volume": 2
+    },
+    "order": 40
+  },
+  {
+    "id": "cinematic-female",
+    "name": "Cinematic Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "25–45",
+    "ageGroup": "adult",
+    "description": "A dramatic storyteller with a wide emotional reach. Big pauses, soft beginnings and soaring, filmic endings.",
+    "tags": [
+      "Emotional",
+      "Dramatic",
+      "Powerful"
+    ],
+    "engineVoice": "en-US-EmmaMultilingualNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "EmmaMultilingual",
+    "prosody": {
+      "rate": -8,
+      "pitch": -1,
+      "volume": 6
+    },
+    "order": 41
+  },
+  {
+    "id": "luxury-female",
+    "name": "Luxury Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "30–50",
+    "ageGroup": "mature",
+    "description": "A sleek, refined Singaporean-English voice. Smooth, quiet and elegant, with the calm of a luxury boutique.",
+    "tags": [
+      "Smooth",
+      "Refined",
+      "Sophisticated"
+    ],
+    "engineVoice": "en-SG-LunaNeural",
+    "locale": "en-SG",
+    "accent": "Singapore English",
+    "speaker": "Luna",
+    "prosody": {
+      "rate": -6,
+      "pitch": -2,
+      "volume": -2
+    },
+    "order": 42
+  },
+  {
+    "id": "commercial-female",
+    "name": "Commercial Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "25–40",
+    "ageGroup": "adult",
+    "description": "A bright, persuasive voice with a smile. Upbeat, clear and engaging, with a natural lift on the key benefit.",
+    "tags": [
+      "Persuasive",
+      "Bright",
+      "Engaging"
+    ],
+    "engineVoice": "en-NG-EzinneNeural",
+    "locale": "en-NG",
+    "accent": "Nigerian English",
+    "speaker": "Ezinne",
+    "prosody": {
+      "rate": 6,
+      "pitch": 3,
+      "volume": 8
+    },
+    "order": 43
+  },
+  {
+    "id": "friendly-female",
+    "name": "Friendly Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "22–40",
+    "ageGroup": "adult",
+    "description": "A warm Kenyan-English voice with an open, friendly tone. Easy, kind and welcoming, like a good friend at the door.",
+    "tags": [
+      "Welcoming",
+      "Warm",
+      "Approachable"
+    ],
+    "engineVoice": "en-KE-AsiliaNeural",
+    "locale": "en-KE",
+    "accent": "Kenyan English",
+    "speaker": "Asilia",
+    "prosody": {
+      "rate": 2,
+      "pitch": 2,
+      "volume": 2
+    },
+    "order": 44
+  },
+  {
+    "id": "confident-female",
+    "name": "Confident Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "25–45",
+    "ageGroup": "adult",
+    "description": "A strong South African voice with firm, clear consonants. Assertive and composed, she says a thing once and means it.",
+    "tags": [
+      "Assertive",
+      "Strong",
+      "Clear"
+    ],
+    "engineVoice": "en-ZA-LeahNeural",
+    "locale": "en-ZA",
+    "accent": "South African English",
+    "speaker": "Leah",
+    "prosody": {
+      "rate": -2,
+      "pitch": -4,
+      "volume": 6
+    },
+    "order": 45
+  },
+  {
+    "id": "whispering-female",
+    "name": "Whispering Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "20–45",
+    "ageGroup": "adult",
+    "description": "A close, breathy whisper with air around every word. Slow, private and gentle, like a secret shared under a blanket.",
+    "tags": [
+      "Breathy",
+      "Intimate",
+      "Soft"
+    ],
+    "engineVoice": "en-NZ-MollyNeural",
+    "locale": "en-NZ",
+    "accent": "New Zealand English",
+    "speaker": "Molly",
+    "prosody": {
+      "rate": -14,
+      "pitch": -2,
+      "volume": -40
+    },
+    "order": 46
+  },
+  {
+    "id": "husky-female",
+    "name": "Husky Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "25–45",
+    "ageGroup": "adult",
+    "description": "A smoky, slightly raspy voice with a relaxed edge. Low, textured and effortlessly cool.",
+    "tags": [
+      "Raspy",
+      "Smoky",
+      "Textured"
+    ],
+    "engineVoice": "en-IN-NeerjaExpressiveNeural",
+    "locale": "en-IN",
+    "accent": "Indian English",
+    "speaker": "NeerjaExpressive",
+    "prosody": {
+      "rate": -6,
+      "pitch": -8,
+      "volume": -2
+    },
+    "order": 47
+  },
+  {
+    "id": "smooth-female",
+    "name": "Smooth Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "25–45",
+    "ageGroup": "adult",
+    "description": "A silky, rounded voice with a clean finish. Soft edges, smooth phrasing and an easy flow.",
+    "tags": [
+      "Silky",
+      "Clean",
+      "Rounded"
+    ],
+    "engineVoice": "en-PH-RosaNeural",
+    "locale": "en-PH",
+    "accent": "Philippine English",
+    "speaker": "Rosa",
+    "prosody": {
+      "rate": -2,
+      "pitch": -4,
+      "volume": 0
+    },
+    "order": 48
+  },
+  {
+    "id": "emotional-female",
+    "name": "Emotional Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "22–45",
+    "ageGroup": "adult",
+    "description": "An open, sensitive voice that feels every line. Gentle swells, honest drops and quick, real emotion.",
+    "tags": [
+      "Expressive",
+      "Sensitive",
+      "Dynamic"
+    ],
+    "engineVoice": "en-US-JennyNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Jenny",
+    "prosody": {
+      "rate": -2,
+      "pitch": 2,
+      "volume": 0
+    },
+    "order": 49
+  },
+  {
+    "id": "romantic-female",
+    "name": "Romantic Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "22–40",
+    "ageGroup": "adult",
+    "description": "A delicate, warm voice with a soft glow. Slow, close and tender, made for quiet words and slow evenings.",
+    "tags": [
+      "Delicate",
+      "Warm",
+      "Intimate"
+    ],
+    "engineVoice": "en-US-AvaNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Ava",
+    "prosody": {
+      "rate": -8,
+      "pitch": -2,
+      "volume": -4
+    },
+    "order": 50
+  },
+  {
+    "id": "energetic-female",
+    "name": "Energetic Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "18–35",
+    "ageGroup": "young",
+    "description": "A fast, lively Tanzanian-English voice that bursts with enthusiasm. Bright, bouncy and always in a hurry.",
+    "tags": [
+      "Fast",
+      "Enthusiastic",
+      "Lively"
+    ],
+    "engineVoice": "en-TZ-ImaniNeural",
+    "locale": "en-TZ",
+    "accent": "Tanzanian English",
+    "speaker": "Imani",
+    "prosody": {
+      "rate": 14,
+      "pitch": 6,
+      "volume": 10
+    },
+    "order": 51
+  },
+  {
+    "id": "mysterious-female",
+    "name": "Mysterious Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "25–45",
+    "ageGroup": "adult",
+    "description": "A low, airy voice that hides more than it tells. Slow, quiet and secretive, with cool pauses that hang in the air.",
+    "tags": [
+      "Low",
+      "Airy",
+      "Secretive"
+    ],
+    "engineVoice": "en-HK-YanNeural",
+    "locale": "en-HK",
+    "accent": "Hong Kong English",
+    "speaker": "Yan",
+    "prosody": {
+      "rate": -12,
+      "pitch": -6,
+      "volume": -8
+    },
+    "order": 52
+  },
+  {
+    "id": "elegant-female",
+    "name": "Elegant Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "30–55",
+    "ageGroup": "mature",
+    "description": "A graceful, measured British voice with a soft finish. Every word placed with care and quiet polish.",
+    "tags": [
+      "Graceful",
+      "Measured",
+      "Sophisticated"
+    ],
+    "engineVoice": "en-GB-HollieNeural",
+    "locale": "en-GB",
+    "accent": "British English",
+    "speaker": "Hollie",
+    "prosody": {
+      "rate": -6,
+      "pitch": -3,
+      "volume": 0
+    },
+    "order": 53
+  },
+  {
+    "id": "comedic-female",
+    "name": "Comedic Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "20–40",
+    "ageGroup": "young",
+    "description": "A bouncy, playful voice with quick comic timing. Bright jumps, cheeky pauses and a smile behind every line.",
+    "tags": [
+      "Playful",
+      "Animated",
+      "Expressive"
+    ],
+    "engineVoice": "en-US-EmmaNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Emma",
+    "prosody": {
+      "rate": 8,
+      "pitch": 5,
+      "volume": 4
+    },
+    "order": 54
+  },
+  {
+    "id": "storyteller-female",
+    "name": "Storyteller Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "30–55",
+    "ageGroup": "mature",
+    "description": "A warm Irish storyteller with a flowing rhythm. Expressive, gentle and immersive, she makes a simple line feel like a tale.",
+    "tags": [
+      "Warm",
+      "Flowing",
+      "Immersive"
+    ],
+    "engineVoice": "en-IE-EmilyNeural",
+    "locale": "en-IE",
+    "accent": "Irish English",
+    "speaker": "Emily",
+    "prosody": {
+      "rate": -8,
+      "pitch": 0,
+      "volume": 2
+    },
+    "order": 55
+  },
+  {
+    "id": "animated-female",
+    "name": "Animated Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "18–30",
+    "ageGroup": "young",
+    "description": "A bouncy cartoon voice with big pitch jumps. Fast, funny and exaggerated, with a grin in every syllable.",
+    "tags": [
+      "Exaggerated",
+      "Playful",
+      "Cartoonish"
+    ],
+    "engineVoice": "en-US-AnaNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Ana",
+    "prosody": {
+      "rate": 12,
+      "pitch": 8,
+      "volume": 6
+    },
+    "order": 56
+  },
+  {
+    "id": "teen-female",
+    "name": "Teen Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "15–19",
+    "ageGroup": "teen",
+    "description": "A lively teenage voice, quick and casual. Bright, chatty and full of little sighs and smiles.",
+    "tags": [
+      "Youthful",
+      "Lively",
+      "Chatty"
+    ],
+    "engineVoice": "en-US-AnaNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Ana",
+    "prosody": {
+      "rate": 4,
+      "pitch": 4,
+      "volume": 0
+    },
+    "order": 57
+  },
+  {
+    "id": "asmr-female",
+    "name": "ASMR Female",
+    "category": "female",
+    "gender": "Female",
+    "age": "20–40",
+    "ageGroup": "adult",
+    "description": "An extremely soft, slow ASMR voice. Very quiet, close and careful, with long pauses and delicate breath control.",
+    "tags": [
+      "Soft",
+      "Intimate",
+      "Breath-Controlled"
+    ],
+    "engineVoice": "en-US-MichelleNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Michelle",
+    "prosody": {
+      "rate": -18,
+      "pitch": -2,
+      "volume": -45
+    },
+    "order": 58
+  },
+  {
+    "id": "little-boy",
+    "name": "Little Boy",
+    "category": "age",
+    "gender": "Male",
+    "age": "6–10",
+    "ageGroup": "child",
+    "description": "A small, bright boy's voice, curious and giggly. High, quick and playful, with the uneven rhythm of a child telling a big story.",
+    "tags": [
+      "Childlike",
+      "High",
+      "Playful"
+    ],
+    "engineVoice": "en-US-AnaNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Ana",
+    "prosody": {
+      "rate": 6,
+      "pitch": 10,
+      "volume": 2
+    },
+    "order": 59
+  },
+  {
+    "id": "little-girl",
+    "name": "Little Girl",
+    "category": "age",
+    "gender": "Female",
+    "age": "5–10",
+    "ageGroup": "child",
+    "description": "A sweet little girl's voice, light and giggly. High and clear, with big curious ups and downs.",
+    "tags": [
+      "Childlike",
+      "Sweet",
+      "Expressive"
+    ],
+    "engineVoice": "en-US-AnaNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Ana",
+    "prosody": {
+      "rate": 4,
+      "pitch": 8,
+      "volume": 2
+    },
+    "order": 60
+  },
+  {
+    "id": "teenage-boy",
+    "name": "Teenage Boy",
+    "category": "age",
+    "gender": "Male",
+    "age": "13–17",
+    "ageGroup": "teen",
+    "description": "A teenage boy with a quick, cracking energy. Youthful, informal and a little unsure of his own volume.",
+    "tags": [
+      "Adolescent",
+      "Youthful",
+      "Changing"
+    ],
+    "engineVoice": "en-US-AndrewNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Andrew",
+    "prosody": {
+      "rate": 6,
+      "pitch": 8,
+      "volume": 0
+    },
+    "order": 61
+  },
+  {
+    "id": "teenage-girl",
+    "name": "Teenage Girl",
+    "category": "age",
+    "gender": "Female",
+    "age": "13–17",
+    "ageGroup": "teen",
+    "description": "A bright teenage girl's voice, quick and casual. Youthful, expressive and a little dramatic.",
+    "tags": [
+      "Youthful",
+      "Bright",
+      "Chatty"
+    ],
+    "engineVoice": "en-US-AnaNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Ana",
+    "prosody": {
+      "rate": 5,
+      "pitch": 6,
+      "volume": 0
+    },
+    "order": 62
+  },
+  {
+    "id": "young-adult-male",
+    "name": "Young Adult Male",
+    "category": "age",
+    "gender": "Male",
+    "age": "18–30",
+    "ageGroup": "young",
+    "description": "A fresh British young-adult voice. Natural, clear and lightly confident, with an easy everyday rhythm.",
+    "tags": [
+      "Fresh",
+      "Natural",
+      "Adult"
+    ],
+    "engineVoice": "en-GB-OliverNeural",
+    "locale": "en-GB",
+    "accent": "British English",
+    "speaker": "Oliver",
+    "prosody": {
+      "rate": 2,
+      "pitch": -3,
+      "volume": 0
+    },
+    "order": 63
+  },
+  {
+    "id": "young-adult-female",
+    "name": "Young Adult Female",
+    "category": "age",
+    "gender": "Female",
+    "age": "18–30",
+    "ageGroup": "young",
+    "description": "A bright young-adult voice with a natural rhythm. Clear, friendly and relaxed, like a good colleague on a call.",
+    "tags": [
+      "Bright",
+      "Natural",
+      "Adult"
+    ],
+    "engineVoice": "en-US-EmmaNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Emma",
+    "prosody": {
+      "rate": 2,
+      "pitch": 2,
+      "volume": 0
+    },
+    "order": 64
+  },
+  {
+    "id": "middle-aged-male",
+    "name": "Middle-Aged Male",
+    "category": "age",
+    "gender": "Male",
+    "age": "40–60",
+    "ageGroup": "mature",
+    "description": "A balanced, steady middle-aged voice. Calm, mature and grounded, with the even tone of long experience.",
+    "tags": [
+      "Mature",
+      "Balanced",
+      "Steady"
+    ],
+    "engineVoice": "en-US-EricNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Eric",
+    "prosody": {
+      "rate": -2,
+      "pitch": -6,
+      "volume": 0
+    },
+    "order": 65
+  },
+  {
+    "id": "middle-aged-female",
+    "name": "Middle-Aged Female",
+    "category": "age",
+    "gender": "Female",
+    "age": "40–60",
+    "ageGroup": "mature",
+    "description": "A stable, warm middle-aged voice. Mature, kind and unhurried, with a soft steady centre.",
+    "tags": [
+      "Mature",
+      "Stable",
+      "Warm"
+    ],
+    "engineVoice": "en-US-MichelleNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Michelle",
+    "prosody": {
+      "rate": -4,
+      "pitch": -2,
+      "volume": 0
+    },
+    "order": 66
+  },
+  {
+    "id": "grandfather",
+    "name": "Grandfather",
+    "category": "age",
+    "gender": "Male",
+    "age": "65–85",
+    "ageGroup": "senior",
+    "description": "A low, aged grandfather voice. Slow and slightly shaky, warm at the edges and full of old stories.",
+    "tags": [
+      "Low",
+      "Aged",
+      "Shaky"
+    ],
+    "engineVoice": "en-US-RogerNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Roger",
+    "prosody": {
+      "rate": -14,
+      "pitch": -6,
+      "volume": -4
+    },
+    "order": 67
+  },
+  {
+    "id": "grandmother",
+    "name": "Grandmother",
+    "category": "age",
+    "gender": "Female",
+    "age": "65–85",
+    "ageGroup": "senior",
+    "description": "A soft, aged grandmother voice. Gentle, affectionate and slow, with a small musical lift on the kind words.",
+    "tags": [
+      "Soft",
+      "Aged",
+      "Affectionate"
+    ],
+    "engineVoice": "en-GB-HollieNeural",
+    "locale": "en-GB",
+    "accent": "British English",
+    "speaker": "Hollie",
+    "prosody": {
+      "rate": -14,
+      "pitch": -4,
+      "volume": -4
+    },
+    "order": 68
+  },
+  {
+    "id": "ancient-wizard",
+    "name": "Ancient Wizard",
+    "category": "age",
+    "gender": "Male",
+    "age": "200+",
+    "ageGroup": "senior",
+    "description": "A very old, rough, mystical voice. Deep, slow and gravelly, with long pauses and a whisper of magic in the low notes.",
+    "tags": [
+      "Ancient",
+      "Rough",
+      "Mystical"
+    ],
+    "engineVoice": "en-US-ChristopherNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Christopher",
+    "prosody": {
+      "rate": -16,
+      "pitch": -14,
+      "volume": -6
+    },
+    "order": 69
+  },
+  {
+    "id": "elderly-storyteller",
+    "name": "Elderly Storyteller",
+    "category": "age",
+    "gender": "Male",
+    "age": "65–85",
+    "ageGroup": "senior",
+    "description": "A slow, nostalgic Irish voice. Warm and reflective, with soft pauses, gentle rises and the rhythm of an old tale.",
+    "tags": [
+      "Slow",
+      "Expressive",
+      "Nostalgic"
+    ],
+    "engineVoice": "en-IE-ConnorNeural",
+    "locale": "en-IE",
+    "accent": "Irish English",
+    "speaker": "Connor",
+    "prosody": {
+      "rate": -12,
+      "pitch": -4,
+      "volume": -2
+    },
+    "order": 70
+  },
+  {
+    "id": "evil-villain",
+    "name": "Evil Villain",
+    "category": "character",
+    "gender": "Male",
+    "age": "30–55",
+    "ageGroup": "mature",
+    "description": "A deep, velvety British villain. Quiet, slow and controlled, with a smile that never reaches the eyes.",
+    "tags": [
+      "Deep",
+      "Intimidating",
+      "Controlled"
+    ],
+    "engineVoice": "en-GB-OliverNeural",
+    "locale": "en-GB",
+    "accent": "British English",
+    "speaker": "Oliver",
+    "prosody": {
+      "rate": -12,
+      "pitch": -10,
+      "volume": -4
+    },
+    "order": 71
+  },
+  {
+    "id": "mad-scientist",
+    "name": "Mad Scientist",
+    "category": "character",
+    "gender": "Male",
+    "age": "35–60",
+    "ageGroup": "mature",
+    "description": "A twitchy, eccentric voice that jumps between whispers and excited bursts. Unstable rhythm, strange stresses, wild energy.",
+    "tags": [
+      "Eccentric",
+      "Unstable",
+      "Animated"
+    ],
+    "engineVoice": "en-US-RogerNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Roger",
+    "prosody": {
+      "rate": 12,
+      "pitch": 10,
+      "volume": 6
+    },
+    "order": 72
+  },
+  {
+    "id": "robot",
+    "name": "Robot",
+    "category": "character",
+    "gender": "Male",
+    "age": "Ageless",
+    "ageGroup": "ageless",
+    "description": "A flat, precise, mechanical delivery. Even spacing, clipped endings and no emotion, like a machine reading a status report.",
+    "tags": [
+      "Mechanical",
+      "Precise",
+      "Synthetic"
+    ],
+    "engineVoice": "en-US-SteffanNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Steffan",
+    "prosody": {
+      "rate": -2,
+      "pitch": -6,
+      "volume": 2
+    },
+    "order": 73
+  },
+  {
+    "id": "ai-assistant",
+    "name": "AI Assistant",
+    "category": "character",
+    "gender": "Female",
+    "age": "Ageless",
+    "ageGroup": "ageless",
+    "description": "A clean, calm, composed assistant. Neutral, friendly and precise, with short even phrases and no drama.",
+    "tags": [
+      "Clean",
+      "Neutral",
+      "Composed"
+    ],
+    "engineVoice": "en-US-JennyNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Jenny",
+    "prosody": {
+      "rate": 0,
+      "pitch": -1,
+      "volume": 0
+    },
+    "order": 74
+  },
+  {
+    "id": "android",
+    "name": "Android",
+    "category": "character",
+    "gender": "Female",
+    "age": "Ageless",
+    "ageGroup": "ageless",
+    "description": "Almost human, but not quite. Smooth and polite, with slightly too-even pacing and faintly flat emotional colour.",
+    "tags": [
+      "Human-like",
+      "Subtle",
+      "Synthetic"
+    ],
+    "engineVoice": "en-US-AriaNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Aria",
+    "prosody": {
+      "rate": -2,
+      "pitch": -4,
+      "volume": 0
+    },
+    "order": 75
+  },
+  {
+    "id": "alien",
+    "name": "Alien",
+    "category": "character",
+    "gender": "Male",
+    "age": "Ageless",
+    "ageGroup": "ageless",
+    "description": "An unfamiliar voice with an odd, singing rhythm. Pitching around the beat, with pauses in unexpected places.",
+    "tags": [
+      "Strange",
+      "Resonant",
+      "Unfamiliar"
+    ],
+    "engineVoice": "en-US-AndrewMultilingualNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "AndrewMultilingual",
+    "prosody": {
+      "rate": -8,
+      "pitch": 6,
+      "volume": -4
+    },
+    "order": 76
+  },
+  {
+    "id": "ghost",
+    "name": "Ghost",
+    "category": "character",
+    "gender": "Female",
+    "age": "Ageless",
+    "ageGroup": "ageless",
+    "description": "A faint, airy voice from far away. Slow, thin and haunting, with long empty pauses and a cold, quiet tone.",
+    "tags": [
+      "Airy",
+      "Distant",
+      "Haunting"
+    ],
+    "engineVoice": "en-US-MichelleNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Michelle",
+    "prosody": {
+      "rate": -18,
+      "pitch": -2,
+      "volume": -20
+    },
+    "order": 77
+  },
+  {
+    "id": "demon",
+    "name": "Demon",
+    "category": "character",
+    "gender": "Male",
+    "age": "Ageless",
+    "ageGroup": "ageless",
+    "description": "A low, growling presence. Slow, heavy and dark, with a rough edge that feels too big for the room.",
+    "tags": [
+      "Dark",
+      "Distorted",
+      "Deep"
+    ],
+    "engineVoice": "en-US-ChristopherNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Christopher",
+    "prosody": {
+      "rate": -14,
+      "pitch": -16,
+      "volume": 4
+    },
+    "order": 78
+  },
+  {
+    "id": "angel",
+    "name": "Angel",
+    "category": "character",
+    "gender": "Female",
+    "age": "Ageless",
+    "ageGroup": "ageless",
+    "description": "A soft, clear, floating voice. Gentle and pure, with slow, light phrasing that seems to come from above.",
+    "tags": [
+      "Soft",
+      "Clear",
+      "Ethereal"
+    ],
+    "engineVoice": "en-US-AvaNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Ava",
+    "prosody": {
+      "rate": -8,
+      "pitch": 6,
+      "volume": -4
+    },
+    "order": 79
+  },
+  {
+    "id": "giant",
+    "name": "Giant",
+    "category": "character",
+    "gender": "Male",
+    "age": "Ageless",
+    "ageGroup": "ageless",
+    "description": "An enormous, slow, rumbling voice. Very deep and powerful, with heavy spacing between phrases.",
+    "tags": [
+      "Enormous",
+      "Deep",
+      "Slow"
+    ],
+    "engineVoice": "en-US-ChristopherNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Christopher",
+    "prosody": {
+      "rate": -20,
+      "pitch": -20,
+      "volume": 12
+    },
+    "order": 80
+  },
+  {
+    "id": "goblin",
+    "name": "Goblin",
+    "category": "character",
+    "gender": "Male",
+    "age": "Ageless",
+    "ageGroup": "ageless",
+    "description": "A fast, nasal, raspy chatter. High, twitchy and hyperactive, with abrupt stops and a giggle in the voice.",
+    "tags": [
+      "Nasal",
+      "Raspy",
+      "Hyperactive"
+    ],
+    "engineVoice": "en-US-RogerNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Roger",
+    "prosody": {
+      "rate": 16,
+      "pitch": 16,
+      "volume": 6
+    },
+    "order": 81
+  },
+  {
+    "id": "witch",
+    "name": "Witch",
+    "category": "character",
+    "gender": "Female",
+    "age": "Ageless",
+    "ageGroup": "ageless",
+    "description": "A theatrical, slightly scratchy British voice. Sweet then sharp, with a strange rhythm and a knowing laugh behind it.",
+    "tags": [
+      "Scratchy",
+      "Theatrical",
+      "Mysterious"
+    ],
+    "engineVoice": "en-GB-HollieNeural",
+    "locale": "en-GB",
+    "accent": "British English",
+    "speaker": "Hollie",
+    "prosody": {
+      "rate": -10,
+      "pitch": 2,
+      "volume": 2
+    },
+    "order": 82
+  },
+  {
+    "id": "pirate",
+    "name": "Pirate",
+    "category": "character",
+    "gender": "Male",
+    "age": "Ageless",
+    "ageGroup": "ageless",
+    "description": "A rough, loud, cheerful sea voice with a rolling Irish rhythm. Big, bold and adventurous, made for tall tales.",
+    "tags": [
+      "Rough",
+      "Loud",
+      "Adventurous"
+    ],
+    "engineVoice": "en-IE-ConnorNeural",
+    "locale": "en-IE",
+    "accent": "Irish English",
+    "speaker": "Connor",
+    "prosody": {
+      "rate": 8,
+      "pitch": -4,
+      "volume": 12
+    },
+    "order": 83
+  },
+  {
+    "id": "medieval-knight",
+    "name": "Medieval Knight",
+    "category": "character",
+    "gender": "Male",
+    "age": "Ageless",
+    "ageGroup": "ageless",
+    "description": "A formal, commanding British voice. Strong, clear and heroic, with crisp, ceremonial delivery.",
+    "tags": [
+      "Commanding",
+      "Formal",
+      "Heroic"
+    ],
+    "engineVoice": "en-GB-OliverNeural",
+    "locale": "en-GB",
+    "accent": "British English",
+    "speaker": "Oliver",
+    "prosody": {
+      "rate": -4,
+      "pitch": -6,
+      "volume": 8
+    },
+    "order": 84
+  },
+  {
+    "id": "fantasy-king",
+    "name": "Fantasy King",
+    "category": "character",
+    "gender": "Male",
+    "age": "Ageless",
+    "ageGroup": "ageless",
+    "description": "A majestic, commanding king. Very deep and resonant, with slow, ceremonial weight and absolute certainty.",
+    "tags": [
+      "Majestic",
+      "Commanding",
+      "Resonant"
+    ],
+    "engineVoice": "en-US-ChristopherNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Christopher",
+    "prosody": {
+      "rate": -14,
+      "pitch": -14,
+      "volume": 8
+    },
+    "order": 85
+  },
+  {
+    "id": "fantasy-queen",
+    "name": "Fantasy Queen",
+    "category": "character",
+    "gender": "Female",
+    "age": "Ageless",
+    "ageGroup": "ageless",
+    "description": "A regal queen. Clear, cool and commanding, with elegant pacing and a voice that expects to be obeyed.",
+    "tags": [
+      "Regal",
+      "Majestic",
+      "Authoritative"
+    ],
+    "engineVoice": "en-US-AvaMultilingualNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "AvaMultilingual",
+    "prosody": {
+      "rate": -8,
+      "pitch": -6,
+      "volume": 6
+    },
+    "order": 86
+  },
+  {
+    "id": "cartoon-boy",
+    "name": "Cartoon Boy",
+    "category": "character",
+    "gender": "Male",
+    "age": "Child",
+    "ageGroup": "child",
+    "description": "A hyper cartoon kid. High, fast and exaggerated, with wild pitch jumps and silly timing.",
+    "tags": [
+      "Exaggerated",
+      "Energetic",
+      "Youthful"
+    ],
+    "engineVoice": "en-US-AnaNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Ana",
+    "prosody": {
+      "rate": 14,
+      "pitch": 14,
+      "volume": 6
+    },
+    "order": 87
+  },
+  {
+    "id": "cartoon-girl",
+    "name": "Cartoon Girl",
+    "category": "character",
+    "gender": "Female",
+    "age": "Child",
+    "ageGroup": "child",
+    "description": "A bright cartoon girl with bouncy energy. Sweet, quick and playful, with big expressive leaps.",
+    "tags": [
+      "Bright",
+      "Expressive",
+      "Playful"
+    ],
+    "engineVoice": "en-US-AnaNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Ana",
+    "prosody": {
+      "rate": 10,
+      "pitch": 12,
+      "volume": 6
+    },
+    "order": 88
+  },
+  {
+    "id": "funny-creature",
+    "name": "Funny Creature",
+    "category": "character",
+    "gender": "Male",
+    "age": "Ageless",
+    "ageGroup": "ageless",
+    "description": "A squeaky, wobbly little creature. High, fast and odd, with sudden squeaks and a comic wobble.",
+    "tags": [
+      "Squeaky",
+      "Weird",
+      "Comedic"
+    ],
+    "engineVoice": "en-US-AnaNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Ana",
+    "prosody": {
+      "rate": 18,
+      "pitch": 18,
+      "volume": 8
+    },
+    "order": 89
+  },
+  {
+    "id": "monster",
+    "name": "Monster",
+    "category": "character",
+    "gender": "Male",
+    "age": "Ageless",
+    "ageGroup": "ageless",
+    "description": "A low, rough, growling voice. Slow, heavy and animal, with a gravelly rumble under every word.",
+    "tags": [
+      "Growling",
+      "Rough",
+      "Low"
+    ],
+    "engineVoice": "en-US-ChristopherNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Christopher",
+    "prosody": {
+      "rate": -16,
+      "pitch": -18,
+      "volume": 10
+    },
+    "order": 90
+  },
+  {
+    "id": "tiktok-male-narrator",
+    "name": "TikTok Male Narrator",
+    "category": "creator",
+    "gender": "Male",
+    "age": "18–30",
+    "ageGroup": "young",
+    "description": "A fast, hook-first voice with a bright lift. Casual, curious and built to stop the scroll.",
+    "tags": [
+      "Fast",
+      "Engaging",
+      "Conversational"
+    ],
+    "engineVoice": "en-SG-WayneNeural",
+    "locale": "en-SG",
+    "accent": "Singapore English",
+    "speaker": "Wayne",
+    "prosody": {
+      "rate": 14,
+      "pitch": 2,
+      "volume": 6
+    },
+    "order": 91
+  },
+  {
+    "id": "tiktok-female-narrator",
+    "name": "TikTok Female Narrator",
+    "category": "creator",
+    "gender": "Female",
+    "age": "18–30",
+    "ageGroup": "young",
+    "description": "A bright, fast, expressive voice with big emphasis. Playful and punchy, it grabs attention from the first word.",
+    "tags": [
+      "Expressive",
+      "Bright",
+      "Attention-Grabbing"
+    ],
+    "engineVoice": "en-US-JennyNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Jenny",
+    "prosody": {
+      "rate": 14,
+      "pitch": 5,
+      "volume": 8
+    },
+    "order": 92
+  },
+  {
+    "id": "youtube-documentary-narrator",
+    "name": "YouTube Documentary Narrator",
+    "category": "creator",
+    "gender": "Male",
+    "age": "35–55",
+    "ageGroup": "mature",
+    "description": "A deep, clear, immersive documentary voice. Calm authority, clean phrasing and a steady, cinematic pace.",
+    "tags": [
+      "Deep",
+      "Clear",
+      "Immersive"
+    ],
+    "engineVoice": "en-US-SteffanNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Steffan",
+    "prosody": {
+      "rate": -6,
+      "pitch": -8,
+      "volume": 4
+    },
+    "order": 93
+  },
+  {
+    "id": "youtube-storytime-male",
+    "name": "YouTube Storytime Male",
+    "category": "creator",
+    "gender": "Male",
+    "age": "22–40",
+    "ageGroup": "adult",
+    "description": "A casual, emotional storyteller with a friendly tone. Relaxed, honest and quick to laugh at his own tale.",
+    "tags": [
+      "Natural",
+      "Emotional",
+      "Casual"
+    ],
+    "engineVoice": "en-US-BrianNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Brian",
+    "prosody": {
+      "rate": 2,
+      "pitch": -1,
+      "volume": 0
+    },
+    "order": 94
+  },
+  {
+    "id": "youtube-storytime-female",
+    "name": "YouTube Storytime Female",
+    "category": "creator",
+    "gender": "Female",
+    "age": "22–40",
+    "ageGroup": "adult",
+    "description": "A friendly, expressive Kenyan-English voice. Warm and casual, she tells stories like she is sharing them with a close friend.",
+    "tags": [
+      "Expressive",
+      "Friendly",
+      "Conversational"
+    ],
+    "engineVoice": "en-KE-AsiliaNeural",
+    "locale": "en-KE",
+    "accent": "Kenyan English",
+    "speaker": "Asilia",
+    "prosody": {
+      "rate": 2,
+      "pitch": 2,
+      "volume": 0
+    },
+    "order": 95
+  },
+  {
+    "id": "viral-facts-narrator",
+    "name": "Viral Facts Narrator",
+    "category": "creator",
+    "gender": "Male",
+    "age": "22–40",
+    "ageGroup": "adult",
+    "description": "A rapid-fire facts voice with clean punchy beats. Bright, clear and excited by every new detail.",
+    "tags": [
+      "Fast",
+      "Clear",
+      "Energetic"
+    ],
+    "engineVoice": "en-US-RogerNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Roger",
+    "prosody": {
+      "rate": 14,
+      "pitch": 3,
+      "volume": 6
+    },
+    "order": 96
+  },
+  {
+    "id": "reddit-story-narrator",
+    "name": "Reddit Story Narrator",
+    "category": "creator",
+    "gender": "Male",
+    "age": "20–40",
+    "ageGroup": "adult",
+    "description": "A relaxed, natural Canadian voice with a wry edge. Conversational and slightly amused, with easy pauses and honest reactions.",
+    "tags": [
+      "Relaxed",
+      "Natural",
+      "Expressive"
+    ],
+    "engineVoice": "en-CA-LiamNeural",
+    "locale": "en-CA",
+    "accent": "Canadian English",
+    "speaker": "Liam",
+    "prosody": {
+      "rate": 4,
+      "pitch": -2,
+      "volume": 0
+    },
+    "order": 97
+  },
+  {
+    "id": "crime-story-narrator",
+    "name": "Crime Story Narrator",
+    "category": "creator",
+    "gender": "Male",
+    "age": "30–55",
+    "ageGroup": "mature",
+    "description": "A deep, controlled South African voice that tightens slowly. Low, deliberate and suspenseful, with cold pauses before the turn.",
+    "tags": [
+      "Deep",
+      "Suspenseful",
+      "Controlled"
+    ],
+    "engineVoice": "en-ZA-LukeNeural",
+    "locale": "en-ZA",
+    "accent": "South African English",
+    "speaker": "Luke",
+    "prosody": {
+      "rate": -10,
+      "pitch": -8,
+      "volume": -2
+    },
+    "order": 98
+  },
+  {
+    "id": "horror-story-narrator",
+    "name": "Horror Story Narrator",
+    "category": "creator",
+    "gender": "Male",
+    "age": "30–55",
+    "ageGroup": "mature",
+    "description": "A quiet, tense, dark British voice. Slow, close and unsettling, with long pauses that feel like something is behind you.",
+    "tags": [
+      "Dark",
+      "Quiet",
+      "Tense"
+    ],
+    "engineVoice": "en-GB-OliverNeural",
+    "locale": "en-GB",
+    "accent": "British English",
+    "speaker": "Oliver",
+    "prosody": {
+      "rate": -14,
+      "pitch": -5,
+      "volume": -8
+    },
+    "order": 99
+  },
+  {
+    "id": "motivational-speaker",
+    "name": "Motivational Speaker",
+    "category": "creator",
+    "gender": "Male",
+    "age": "30–50",
+    "ageGroup": "adult",
+    "description": "A powerful, rising voice that builds to a rally cry. Big energy, strong stresses and inspiring conviction.",
+    "tags": [
+      "Powerful",
+      "Energetic",
+      "Inspiring"
+    ],
+    "engineVoice": "en-KE-ChilembaNeural",
+    "locale": "en-KE",
+    "accent": "Kenyan English",
+    "speaker": "Chilemba",
+    "prosody": {
+      "rate": 8,
+      "pitch": -2,
+      "volume": 12
+    },
+    "order": 100
+  },
+  {
+    "id": "gaming-streamer",
+    "name": "Gaming Streamer",
+    "category": "creator",
+    "gender": "Male",
+    "age": "18–30",
+    "ageGroup": "young",
+    "description": "A spontaneous gamer voice that reacts before it thinks. Excited, loud and funny, with sudden yells and quick laughs.",
+    "tags": [
+      "Spontaneous",
+      "Excited",
+      "Emotional"
+    ],
+    "engineVoice": "en-TZ-ElimuNeural",
+    "locale": "en-TZ",
+    "accent": "Tanzanian English",
+    "speaker": "Elimu",
+    "prosody": {
+      "rate": 12,
+      "pitch": 5,
+      "volume": 6
+    },
+    "order": 101
+  },
+  {
+    "id": "gaming-commentator",
+    "name": "Gaming Commentator",
+    "category": "creator",
+    "gender": "Male",
+    "age": "20–40",
+    "ageGroup": "adult",
+    "description": "A fast, reactive commentator. Sharp, loud and quick, with sudden rises and driving play-by-play energy.",
+    "tags": [
+      "Energetic",
+      "Reactive",
+      "Fast"
+    ],
+    "engineVoice": "en-US-GuyNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Guy",
+    "prosody": {
+      "rate": 16,
+      "pitch": 5,
+      "volume": 10
+    },
+    "order": 102
+  },
+  {
+    "id": "meme-voice",
+    "name": "Meme Voice",
+    "category": "creator",
+    "gender": "Male",
+    "age": "18–35",
+    "ageGroup": "young",
+    "description": "A silly, exaggerated meme voice. Bouncy, sarcastic and loud, with dramatic pauses and cartoon energy.",
+    "tags": [
+      "Exaggerated",
+      "Comedic",
+      "Expressive"
+    ],
+    "engineVoice": "en-AU-WilliamMultilingualNeural",
+    "locale": "en-AU",
+    "accent": "Australian English",
+    "speaker": "WilliamMultilingual",
+    "prosody": {
+      "rate": 10,
+      "pitch": 8,
+      "volume": 6
+    },
+    "order": 103
+  },
+  {
+    "id": "news-commentary",
+    "name": "News Commentary",
+    "category": "creator",
+    "gender": "Male",
+    "age": "30–55",
+    "ageGroup": "adult",
+    "description": "A confident, direct voice with a clear opinion. Bold, informative and steady, with firm stress on every point.",
+    "tags": [
+      "Confident",
+      "Direct",
+      "Informative"
+    ],
+    "engineVoice": "en-US-SteffanNeural",
+    "locale": "en-US",
+    "accent": "American English",
+    "speaker": "Steffan",
+    "prosody": {
+      "rate": 2,
+      "pitch": -2,
+      "volume": 4
+    },
+    "order": 104
+  },
+  {
+    "id": "luxury-lifestyle-narrator",
+    "name": "Luxury Lifestyle Narrator",
+    "category": "creator",
+    "gender": "Female",
+    "age": "25–45",
+    "ageGroup": "adult",
+    "description": "A smooth, calm voice with quiet money energy. Slow, refined and effortless, over soft images of a better life.",
+    "tags": [
+      "Smooth",
+      "Calm",
+      "Sophisticated"
+    ],
+    "engineVoice": "en-SG-LunaNeural",
+    "locale": "en-SG",
+    "accent": "Singapore English",
+    "speaker": "Luna",
+    "prosody": {
+      "rate": -8,
+      "pitch": -2,
+      "volume": -4
+    },
+    "order": 105
+  },
+  {
+    "id": "history-narrator",
+    "name": "History Narrator",
+    "category": "creator",
+    "gender": "Male",
+    "age": "35–60",
+    "ageGroup": "mature",
+    "description": "An authoritative, measured voice with a sense of time. Clear, calm and factual, with weight on dates and turning points.",
+    "tags": [
+      "Authoritative",
+      "Measured",
+      "Informative"
+    ],
+    "engineVoice": "en-IN-PrabhatNeural",
+    "locale": "en-IN",
+    "accent": "Indian English",
+    "speaker": "Prabhat",
+    "prosody": {
+      "rate": -6,
+      "pitch": -5,
+      "volume": 2
+    },
+    "order": 106
+  }
+]

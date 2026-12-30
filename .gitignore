@@ -1,0 +1,11 @@
+node_modules
+dist
+data/media
+data/uploads
+data/tmp
+data/showcase
+data/generations.json
+public/fonts
+shots
+ref-*.png
+*.log

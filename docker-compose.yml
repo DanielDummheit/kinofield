@@ -1,0 +1,14 @@
+services:
+  kinofield:
+    build: .
+    container_name: kinofield
+    restart: unless-stopped
+    ports:
+      - "3004:3004"
+    environment:
+      - DATA_DIR=/var/lib/kinofield
+    volumes:
+      - kinofield-data:/var/lib/kinofield
+
+volumes:
+  kinofield-data:

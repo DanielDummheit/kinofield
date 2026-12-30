@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Archivo';
+  src: url('/fonts/Archivo.ttf') format('truetype');
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter.ttf') format('truetype');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'SpaceGrotesk';
+  src: url('/fonts/SpaceGrotesk.ttf') format('truetype');
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Archivo", "Inter", sans-serif;
+  --font-grotesk: "SpaceGrotesk", "Inter", sans-serif;
+
+  --color-ink: #070709;
+  --color-ink2: #0b0c0f;
+  --color-panel: #111216;
+  --color-panel2: #17181d;
+  --color-panel3: #1e2026;
+  --color-line: #23252b;
+  --color-line2: #2f323a;
+  --color-lime: #d8ff3c;
+  --color-lime2: #c6f02a;
+  --color-mut: #9296a0;
+  --color-mut2: #6b6f79;
+  --color-pink: #ff3d8b;
+
+  --animate-marquee: marquee 48s linear infinite;
+  --animate-marquee-slow: marquee 70s linear infinite;
+  --animate-shimmer: shimmer 1.6s linear infinite;
+  --animate-fadeup: fadeup 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-pulse-soft: pulseSoft 2.2s ease-in-out infinite;
+  --animate-pop: pop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes shimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+@keyframes fadeup {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes pulseSoft {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+@keyframes pop {
+  from { opacity: 0; transform: scale(0.96) translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--color-ink);
+    color: #f5f6f7;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  ::selection {
+    background: var(--color-lime);
+    color: #000;
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #2a2c33 transparent;
+  }
+}
+
+@layer components {
+  .display {
+    font-family: var(--font-display);
+    font-stretch: 125%;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -0.015em;
+    line-height: 0.95;
+  }
+  .btn-lime {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background: var(--color-lime);
+    color: #07070a;
+    font-weight: 700;
+    border-radius: 0.85rem;
+    transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.2s ease;
+  }
+  .btn-lime:hover {
+    background: #e6ff6b;
+    box-shadow: 0 0 28px -6px rgba(216, 255, 60, 0.55);
+  }
+  .btn-lime:active {
+    transform: scale(0.98);
+  }
+  .btn-lime:disabled {
+    opacity: 0.45;
+    box-shadow: none;
+    cursor: not-allowed;
+  }
+  .card {
+    background: var(--color-panel);
+    border: 1px solid var(--color-line);
+    border-radius: 1.25rem;
+  }
+  .pill-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    height: 2.25rem;
+    padding: 0 0.7rem;
+    border-radius: 0.75rem;
+    border: 1px solid var(--color-line);
+    background: var(--color-panel2);
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 12.5px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+  }
+  .pill-btn:hover {
+    border-color: rgba(255, 255, 255, 0.22);
+    color: #fff;
+    background: var(--color-panel3);
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .text-grad-lime {
+    background: linear-gradient(90deg, #d8ff3c, #a5ffb5 55%, #59f2ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .edge-fade-x {
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+  }
+  .shimmer {
+    background: linear-gradient(100deg, rgba(255, 255, 255, 0.02) 25%, rgba(255, 255, 255, 0.09) 42%, rgba(255, 255, 255, 0.02) 60%);
+    background-size: 200% 100%;
+    animation: shimmer 1.6s linear infinite;
+  }
+  .glass {
+    background: rgba(10, 11, 14, 0.74);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+  .noise-bg {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+}

@@ -23,6 +23,16 @@ The engine is Microsoft Edge Neural TTS (`edge-tts`). It has 309 real neural spe
 - **Voice design** never clones a voice. It matches real speakers. If an accent has fewer than 3 matching speakers, the extra previews reuse the speaker with a different delivery, and the UI says so.
 - Child voices: Edge has one English child voice (Ana). Other accents and languages use an adult speaker with a higher pitch preset, and the UI says so.
 
+## Browser edition (Kinovoice Web)
+
+The [`web/`](web/README.md) folder holds **Kinovoice Web**: the same studio as a website that
+runs in the browser, hosted free on Freebuff Sites. It has the same 106 voices, 21 languages,
+30 emotions, style controls, Voice Library, Compare, Voice Design and History. Speech comes
+from the same Edge voices in the same format (MP3, 24 kHz, 48 kbps, mono, no re-encode) and
+clips are stored in the browser (IndexedDB). A small Cloudflare Worker serves the site and
+relays the Edge audio, because the Edge service only answers requests with the Edge browser
+signature. Live preview: https://kinovoice-l8au6f-preview.freebuff.site
+
 ## Run locally (dev)
 
 ```bash

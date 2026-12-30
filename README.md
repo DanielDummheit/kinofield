@@ -15,6 +15,11 @@ CRF 19 for better quality than the server build. Live on Freebuff Sites:
 https://kinofield-75zs2k-preview.freebuff.site — the static build for GitHub Pages is in the
 `gh-pages` branch.
 
+The Kinovoice voice studio also has a browser edition in
+[`kinovoice/web/`](kinovoice/web/README.md): the same 106 voices, 30 emotions, Voice Design
+and History on the same Edge voices with the same MP3 quality (24 kHz, 48 kbps, mono, no
+re-encode). Live preview: https://kinovoice-l8au6f-preview.freebuff.site
+
 ## Features
 
 - **Text to video** and **image to video** (uploaded photo becomes the animated first frame)
